@@ -36,4 +36,69 @@
 | message    | text     |             |
 | userId     | Int      | Not Null Fk |
 
+## `customer`
+
+| Column       | DataType | Details     |
+|--------------|----------|-------------|
+| SerialId     | Int      | Pk Not Null |
+| firstName    | Varchar  | Not Null    |
+| lastName     | Varchar  | Not Null    |
+| displayName  | Varchar  | Not Null    |
+| street       | Varchar  | Not Null    |
+| city         | Varchar  | Not Null    |
+| state        | Varchar  | Not Null    |
+| postalCode   | Varchar  | Not Null    |
+| mobileNumber | Varchar  | Not Null    |
+| homeNumber   | Varchar  |             |
+| email        | Varchar  | Not Null    |
+| company      | Varchar  |             |
+| jobTitle     | Varchar  |             |
+| workNumber   | Varchar  |             |
+
+## `category`
+
+| Column     | DataType | Details     |
+|------------|----------|-------------|
+| SerialId   | Int      | Pk Not Null |
+| name       | Varchar  | Not Null    |
+| image      | Varchar  |             |
+| businessId | Int      | Not Null Fk |
+
+## `service`
+
+| Column      | DataType | Details     |
+|-------------|----------|-------------|
+| SerialId    | Int      | Pk Not Null |
+| name        | Varchar  | Not Null    |
+| description | Text     | Not Null    |
+| image       | Varchar  |             |
+| unit        | Varchar  | Not Null    |
+| cost        | Int      | Not Null    |
+| price       | Int      | Not Null    |
+| categoryId  | Int      | Not Null FK |
+
+
+## `job`
+
+| Column     | DataType | Details     |
+|------------|----------|-------------|
+| SerialId   | Int      | Pk Not Null |
+| fromDate   | Date     | Not Null    |
+| fromTime   | Time     | Not Null    |
+| toDate     | Date     | Not Null    |
+| toTime     | Time     | Not Null    |
+| message    | Text     |             |
+| serviceId  | Int      | Not Null Fk |
+| customerId | Int      | Not Null Fk |
+
+## `jobService`
+
+| Column    | DataType | Details     |
+|-----------|----------|-------------|
+| SerialId  | Int      | Pk Not Null |
+| serviceId | Int      | Not Null Fk |
+| jobId     | Int      | Not Null Fk |
+
+
+
 
