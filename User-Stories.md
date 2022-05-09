@@ -24,12 +24,3 @@
 * R: As a current user, I want to be able to see all jobs.
 * U: As a current user, I want to be able to update jobs information (role permits).
 * D: As a current user, I want to be able to delete jobs (role permits).
-
-## `Customers`
-
-* C: As a current user, I'd like to be able to create customers .
-* R: As a current user, I want to be able to see all customers.
-* U: As a current user, I want to be able to update customers information (role permits).
-* D: As a current user, I want to be able to delete customers information (role permits).
-
-
