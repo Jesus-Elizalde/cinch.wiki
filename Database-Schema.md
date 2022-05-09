@@ -2,7 +2,7 @@
 
 # **Database Schema**
 
-## `users`
+## `Users`
 
 | Column         | DataType | Details     |
 |----------------|----------|-------------|
@@ -18,7 +18,7 @@
 | userColor      | Varchar  | Not Null    |
 
 
-## `business`
+## `Business`
 
 | Column     | DataType | Details     |
 |------------|----------|-------------|
@@ -36,7 +36,7 @@
 | message    | text     |             |
 | userId     | Int      | Not Null Fk |
 
-## `customer`
+## `Customer`
 
 | Column       | DataType | Details     |
 |--------------|----------|-------------|
@@ -55,7 +55,7 @@
 | jobTitle     | Varchar  |             |
 | workNumber   | Varchar  |             |
 
-## `category`
+## `Category`
 
 | Column     | DataType | Details     |
 |------------|----------|-------------|
@@ -64,7 +64,7 @@
 | image      | Varchar  |             |
 | businessId | Int      | Not Null Fk |
 
-## `service`
+## `Service`
 
 | Column      | DataType | Details     |
 |-------------|----------|-------------|
@@ -78,7 +78,7 @@
 | categoryId  | Int      | Not Null FK |
 
 
-## `job`
+## `Job`
 
 | Column     | DataType | Details     |
 |------------|----------|-------------|
@@ -91,7 +91,7 @@
 | serviceId  | Int      | Not Null Fk |
 | customerId | Int      | Not Null Fk |
 
-## `jobService`
+## `JobService`
 
 | Column    | DataType | Details     |
 |-----------|----------|-------------|
